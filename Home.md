@@ -9,7 +9,7 @@ In power electronics class (ENGR 460) we were given a cheap 18V 2.5W solar panel
 </p>
 
 <h2>Extracting Maximum Power</h2>
-It is well known that in order to extract maximum power from a source the impedance of the source and load must be matched. Unfortunately, the I-V characteristics of a solar panel is not so straight forward (shown below). Exploring the 
+It is well known that in order to extract maximum power from a source the impedance of the source and load must be matched. Unfortunately, the I-V characteristics of a solar panel is not so straight forward (shown below).
 
 <p align="center">
 <img src="images/IV.gif" width="450" align="center"> 
