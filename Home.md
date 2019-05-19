@@ -13,3 +13,5 @@ It is well known that in order to extract maximum power from a source the impeda
 <p align="center">
 <img src="images/IV.gif" width="450" align="center"> 
 </p>
+
+\(2x+2=0 \int\)
